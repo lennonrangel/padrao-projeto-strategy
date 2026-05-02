@@ -2,11 +2,13 @@
 
 Projeto desenvolvido para a disciplina de **Arquitetura e Projeto de Software**.
 
-## Descrição
-
 Este projeto demonstra a implementação do padrão comportamental **Strategy**, que tem como objetivo definir uma família de algoritmos, encapsulá-los em classes separadas e torná-los intercambiáveis, permitindo que o algoritmo varie independentemente dos clientes que o utilizam.
 
 O padrão foi aplicado para calcular o **frete** de um pedido. Em vez de condicionar o cálculo com estruturas `if/else`, cada estratégia de entrega é encapsulada em sua própria classe, podendo ser trocada em tempo de execução.
+
+## Diagrama de Classes:
+
+<img width="1546" height="1099" alt="Image" src="https://github.com/user-attachments/assets/2d2083b0-9154-40e1-8178-b0c957447823" />
 
 ## Estrutura
 
